@@ -231,9 +231,9 @@ def evaluate_claim(claim: dict, verbose: bool = False) -> dict:
                     "tool_call_id": tc.id,
                     "content": json.dumps(result),
                 })
-            continue  # let the model see tool results and decide next step
+            continue  
 
-        # No more tool calls -> this should be the final JSON decision
+        
         parsed = _safe_parse_json(message.content or "")
         if parsed is None:
             return _fallback_manual_review(claim, "final response was not valid JSON")

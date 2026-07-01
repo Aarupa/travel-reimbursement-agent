@@ -42,8 +42,4 @@ def chat(messages, tools=None, tool_choice="auto", temperature=0.1):
     )
     return response.choices[0].message
 
-# --- To swap to OpenAI instead of Groq ---
-# from openai import OpenAI
-# def get_client():
-#     return OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
-# ...and set DEFAULT_MODEL = "gpt-4o-mini". The chat() call signature is identical.
+
