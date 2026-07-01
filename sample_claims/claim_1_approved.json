@@ -1,0 +1,15 @@
+{
+  "claim_id": "CLM-2025-06-001",
+  "employee_name": "Rahul Mehta",
+  "department": "Engineering",
+  "purpose": "Client Meeting",
+  "travel": {"from": "2025-06-01", "to": "2025-06-02", "location": "Delhi"},
+  "submitted_date": "2025-06-05",
+  "expenses": [
+    {"category": "Flight", "date": "2025-06-01", "vendor": "IndiGo", "amount": 5780, "receipt": true},
+    {"category": "Hotel", "date": "2025-06-01", "vendor": "City Inn", "amount": 2300, "nights": 1, "receipt": true},
+    {"category": "Meals", "date": "2025-06-01", "vendor": "Various", "amount": 1300, "days": 2, "receipt": true},
+    {"category": "Local Conveyance", "date": "2025-06-01", "vendor": "Uber", "amount": 450, "receipt": true}
+  ],
+  "total_claimed": 9830
+}

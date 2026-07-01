@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-2025-04-014",
+  "employee_name": "Vikram Patil",
+  "department": "Sales",
+  "purpose": "Personal Meeting (No approval)",
+  "travel": {"from": "2025-04-20", "to": "2025-04-23", "location": "Goa"},
+  "submitted_date": "2025-04-25",
+  "expenses": [
+    {"category": "Flight", "date": "2025-04-20", "vendor": "SpiceJet", "amount": 7800, "receipt": true},
+    {"category": "Hotel", "date": "2025-04-20", "vendor": "Beach Resort", "amount": 6000, "nights": 3, "receipt": true},
+    {"category": "Meals", "date": "2025-04-21", "vendor": "Various", "amount": 2000, "days": 3, "receipt": true},
+    {"category": "Alcohol", "date": "2025-04-21", "vendor": "Beach Bar", "amount": 1500, "receipt": true},
+    {"category": "Taxi", "date": "2025-04-21", "vendor": "Local Taxi", "amount": 1200, "receipt": false}
+  ],
+  "total_claimed": 12309
+}

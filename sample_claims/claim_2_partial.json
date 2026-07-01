@@ -1,0 +1,16 @@
+{
+  "claim_id": "CLM-2025-05-001",
+  "employee_name": "Aarti Lahane",
+  "department": "Engineering",
+  "purpose": "Client Meeting",
+  "travel": {"from": "2025-05-10", "to": "2025-05-12", "location": "Pune"},
+  "submitted_date": "2025-05-15",
+  "expenses": [
+    {"category": "Flight", "date": "2025-05-10", "vendor": "IndiGo", "amount": 6250, "receipt": true},
+    {"category": "Hotel", "date": "2025-05-10", "vendor": "Hotel BlueLily", "amount": 4500, "nights": 2, "receipt": true},
+    {"category": "Meals", "date": "2025-05-11", "vendor": "Cafe Goodluck", "amount": 850, "days": 1, "receipt": true},
+    {"category": "Local Conveyance", "date": "2025-05-11", "vendor": "Uber", "amount": 620, "receipt": true},
+    {"category": "Internet", "date": "2025-05-11", "vendor": "Airtel", "amount": 499, "receipt": false}
+  ],
+  "total_claimed": 12719
+}

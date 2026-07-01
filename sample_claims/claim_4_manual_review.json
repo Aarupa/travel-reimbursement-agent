@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-2025-06-002",
+  "employee_name": "Neha Sharma",
+  "department": "Training",
+  "purpose": "Training",
+  "travel": {"from": "2025-06-05", "to": "2025-06-05", "location": "Bangalore"},
+  "submitted_date": "2025-06-06",
+  "expenses": [
+    {"category": "Taxi", "date": "2025-06-05", "vendor": "Local Taxi", "amount": 1200, "receipt": false},
+    {"category": "Hotel", "date": "2025-06-05", "vendor": "City Stay", "amount": 2700, "nights": 1, "receipt": true},
+    {"category": "Meals", "date": "2025-06-05", "vendor": "Various", "amount": 800, "days": 1, "receipt": true}
+  ],
+  "total_claimed": 4700
+}

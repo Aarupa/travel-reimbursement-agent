@@ -1,0 +1,50 @@
+{
+  "currency": "INR",
+  "categories": {
+    "Flight": {
+      "eligible": true,
+      "rule": "Economy class only",
+      "limit_type": "actual_capped",
+      "max_per_trip": null,
+      "notes": "Reimbursed at actual cost if Economy; no fixed cap, but Business/First class fares are disallowed."
+    },
+    "Hotel": {
+      "eligible": true,
+      "rule": "Max INR 2500 per night",
+      "limit_type": "per_night",
+      "max_per_night": 2500
+    },
+    "Meals": {
+      "eligible": true,
+      "rule": "Max INR 750 per day",
+      "limit_type": "per_day",
+      "max_per_day": 750,
+      "excludes": ["Alcohol"]
+    },
+    "Local Conveyance": {
+      "eligible": true,
+      "rule": "Max INR 1000 per day, includes taxi/metro/auto",
+      "limit_type": "per_day",
+      "max_per_day": 1000
+    },
+    "Internet": {
+      "eligible": false,
+      "rule": "Internet/data charges are not reimbursable",
+      "limit_type": "not_eligible",
+      "max_per_day": 0
+    },
+    "Alcohol": {
+      "eligible": false,
+      "rule": "Alcohol is never reimbursable",
+      "limit_type": "not_eligible",
+      "max_per_day": 0
+    },
+    "Taxi": {
+      "eligible": true,
+      "rule": "Treated under Local Conveyance, max INR 1000 per day",
+      "limit_type": "per_day",
+      "max_per_day": 1000
+    }
+  },
+  "submission_window_days": 30
+}

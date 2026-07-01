@@ -1,0 +1,14 @@
+{
+  "matrix": [
+    {"min": 0,     "max": 10000,    "approver_role": "Team Lead"},
+    {"min": 10001, "max": 25000,    "approver_role": "Manager"},
+    {"min": 25001, "max": 50000,    "approver_role": "Senior Manager"},
+    {"min": 50001, "max": null,     "approver_role": "Finance Head"}
+  ],
+  "other_rules": {
+    "submission_window_days": 30,
+    "duplicate_claims_allowed": false,
+    "missing_receipt_action": "manual_review",
+    "policy_exception_action": "manual_review"
+  }
+}

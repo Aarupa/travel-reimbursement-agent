@@ -1,0 +1,12 @@
+[
+  {
+    "claim_id": "CLM-2025-04-014",
+    "employee_name": "Vikram Patil",
+    "travel": {"from": "2025-04-20", "to": "2025-04-23", "location": "Goa"}
+  },
+  {
+    "claim_id": "CLM-2025-03-009",
+    "employee_name": "Rahul Mehta",
+    "travel": {"from": "2025-03-01", "to": "2025-03-02", "location": "Delhi"}
+  }
+]
